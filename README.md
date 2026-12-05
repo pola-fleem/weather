@@ -20,3 +20,11 @@ This project can be installed as a Progressive Web App (PWA). Build it with `npm
 
 ## Build one single HTML file
     npm run build      # result: dist/index.html
+
+## Deploy to Vercel
+
+Deploy the project root: the folder containing `package.json`, `vercel.json`, and `src/`. Use the Vite framework preset, `npm run build` as the build command, and `dist` as the output directory. Build tools are regular dependencies so Vercel can find Vite during production builds.
+
+The app uses browser-accessible weather and geocoding APIs directly. The Vercel config supports the single-page app fallback and keeps the PWA service worker from being stuck behind a long-lived browser cache.
+
+Vercel uses Node.js `20.19.0` or newer for the current Vite build.
